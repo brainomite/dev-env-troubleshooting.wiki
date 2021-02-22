@@ -1,3 +1,3 @@
-- [home](https://github.com/brainomite/dev-env-troubleshooting/wiki/dsd)
+- [home](https://github.com/brainomite/dev-env-troubleshooting/wiki/home)
   - Mac
   - Windows
