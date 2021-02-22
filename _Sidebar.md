@@ -1,4 +1,4 @@
 - [home](https://github.com/brainomite/dev-env-troubleshooting/wiki/home)
   - Mac
-    - [NPM](https://github.com/brainomite/dev-env-troubleshooting/wiki/home/mac-npm)
+    - [NPM](https://github.com/brainomite/dev-env-troubleshooting/wiki/mac-npm)
   - Windows
