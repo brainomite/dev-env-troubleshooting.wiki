@@ -19,10 +19,10 @@ If the result is `/usr/local/bin/node`, node was installed manually, not via NVM
 ### Solution
 
 1. Validate if NVM is installed
-  1. run `nvm --version`
-  2. install if necessary note some students are on bash and others are on zsh
+    1. run `nvm --version`
+    2. install if necessary note some students are on bash and others are on zsh
 2. run `nvm ls` 
-  1. if node isn't installed, `nvm install --lts`
+    1. if node isn't installed, `nvm install --lts`
 3. close and re-open terminal
 4. The problem should be resolved
 
