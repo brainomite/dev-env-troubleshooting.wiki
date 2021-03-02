@@ -8,4 +8,6 @@ Brew was never installed
 
 #### Solution
 
-Install brew, see the one line instructions on [Brew's site](https://brew.sh/)
+Install brew.
+  - run the following command:
+     - `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
