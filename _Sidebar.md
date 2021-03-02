@@ -1,5 +1,6 @@
 - [home](https://github.com/brainomite/dev-env-troubleshooting/wiki/home)
   - Mac
     - [NPM](https://github.com/brainomite/dev-env-troubleshooting/wiki/NPM-on-Macs)
+    - [NVM](https://github.com/brainomite/dev-env-troubleshooting/wiki/NVM-on-Macs)
     - [Brew](https://github.com/brainomite/dev-env-troubleshooting/wiki/Brew-on-Macs)
   - Windows
